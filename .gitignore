@@ -1,0 +1,19 @@
+# Python cache & build
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+target/
+.pytest_cache/
+.mypy_cache/
+
+# General cache, temp & backups
+.cache/
+*.log
+*.tmp
+*.bak
+*.bk
+*~
+.DS_Store
